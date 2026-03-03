@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>salim-shop| قطع غيار أصلية</title>
+    <style>
+        :root {
+            --primary-blue: #1a4a7a;
+            --success-green: #25d366;
+            --light-bg: #f4f7f6;
+        }
+        body { font-family: 'Segoe UI', Tahoma, sans-serif; margin: 0; background: var(--light-bg); color: #333; }
+        
+        header { background: white; padding: 20px; text-align: center; border-bottom: 3px solid var(--primary-blue); }
+        .shop-name { color: var(--primary-blue); font-size: 28px; font-weight: bold; margin: 0; }
+
+        /* عرض الصور بشكل أفقي احترافي */
+        .image-gallery { 
+            display: flex; 
+            overflow-x: auto; 
+            padding: 20px; 
+            gap: 15px; 
+            background: #fff;
+            -webkit-overflow-scrolling: touch;
+        }
+        .image-gallery::-webkit-scrollbar { display: none; }
+        .image-gallery img { 
+            width: 250px; 
+            height: 300px; 
+            object-fit: cover; 
+            border-radius: 15px; 
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            flex-shrink: 0;
+            border: 1px solid #ddd;
+        }
+
+        .product-details { padding: 20px; background: white; margin: 15px; border-radius: 20px; text-align: right; }
+        .price-tag { color: #e74c3c; font-size: 24px; font-weight: bold; margin: 10px 0; }
+        
+        .specs-list { list-style: none; padding: 0; margin: 20px 0; }
+        .specs-list li { padding: 12px 0; border-bottom: 1px solid #eee; display: flex; align-items: center; gap: 10px; }
+        
+        .order-box { position: sticky; bottom: 0; background: white; padding: 15px; box-shadow: 0 -5px 20px rgba(0,0,0,0.05); }
+        .btn-whatsapp { 
+            background: var(--success-green); 
+            color: white; 
+            text-decoration: none; 
+            display: block; 
+            text-align: center; 
+            padding: 18px; 
+            border-radius: 12px; 
+            font-size: 20px; 
+            font-weight: bold; 
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1 class="shop-name">salim-shop</h1>
+    <p style="margin: 5px 0 0; color: #666;">قطع غيار أصلية ومضمونة</p>
+</header>
+
+<div class="image-gallery">
+    <a href="https://ibb.co/svyHB8KY"><img src="https://i.ibb.co/xSJH4x1T/IMG-20260303-WA0010.jpg" alt="IMG-20260303-WA0010" border="0"></a>
+<a href="https://ibb.co/B5tZ4H6J"><img src="https://i.ibb.co/hJyWXxdN/IMG-20260303-WA0009.jpg" alt="IMG-20260303-WA0009" border="0"></a>
+<a href="https://ibb.co/tMXqnFCr"><img src="https://i.ibb.co/GvTWGNPS/IMG-20260303-WA0007.jpg" alt="IMG-20260303-WA0007" border="0"></a>
+</div>
+
+<div class="product-details">
+    <h2 style="margin-top: 0;">قطعة غيار أصلية (قابس 4 دبابيس)</h2>
+    <div class="price-tag">السعر: حسب الطلب</div>
+    
+    <ul class="specs-list">
+        <li>✅ <strong>الحالة:</strong> مستعملة ونظيفة جداً (كما في الصور).</li>
+        <li>✅ <strong>الجودة:</strong> قطعة أصلية من المصنع لضمان توافق تام.</li>
+        <li>✅ <strong>الضمان:</strong> إمكانية المعاينة عند الاستلام.</li>
+        <li>✅ <strong>التوصيل:</strong> متوفر لجميع الولايات.</li>
+    </ul>
+
+    <div style="background: #fff9e6; padding: 15px; border-radius: 10px; border-right: 5px solid #f1c40f; font-size: 14px;">
+        <strong>نصيحة:</strong> يرجى مقارنة القطعة القديمة بصور المعرض أعلاه، خاصة أماكن التثبيت ومقبس الكهرباء.
+    </div>
+</div>
+
+<div class="order-box">
+    <a href="javascript:void(0)" class="btn-whatsapp" onclick="sendOrder()">
+        طلب الشراء عبر واتساب ✅
+    </a>
+</div>
+
+<script>
+    function sendOrder() {
+        const phone = "+213671922715"; // رقمك المسجل
+        const text = encodeURIComponent("*طلب شراء قطعة غيار*\nتحية طيبة، أريد الاستفسار عن سعر وتوفر القطعة الأصلية التي شاهدتها في KADI-SHOP.");
+        window.open(`https://wa.me/${phone}?text=${text}`, '_blank');
+    }
+</script>
+
+</body>
+</html>
